@@ -1,8 +1,8 @@
 How do you win?
-collect all the points
+.collect all the points
 
 How do you lose?
-get eaten by ghosts
+.get eaten by ghosts
 
 How do you play the game/ controls?
 keyDown down arrow
