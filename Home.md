@@ -21,6 +21,7 @@ How does each sprite behave?
 What variables/ constants will you need?
 - var playerXpos var playerYpos const playerSIZE var playerXspeed var playerYspeed 
 - var enemyXpos var enemyYpos const enemySIZE var enemyXspeed var enemyYspeed
+
 Update the sprite behavior to be pseudo code with conditions and vars 
 
 
