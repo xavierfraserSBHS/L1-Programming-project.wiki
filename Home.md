@@ -15,7 +15,7 @@ What sprites are involved?
 - yellow chopper player
 
 How does each sprite behave? 
-- ghosts try to catch player
+- ghosts try to block player
 - player trys to gain points
 
 What variables/ constants will you need?
